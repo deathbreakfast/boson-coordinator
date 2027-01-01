@@ -235,7 +235,7 @@ dependencies = [
 [[package]]
 name = "boson-valence-identity"
 version = "0.1.0"
-source = "git+https://github.com/unified-field-dev/boson-valence-identity?branch=main#d2a6794f0c393a16b82ebe2c174b2086de0534eb"
+source = "git+https://github.com/unified-field-dev/boson-valence-identity?branch=main#18e827f6465fa27b56cfcc892dfb180afdd3da36"
 dependencies = [
  "boson-core",
  "serde",
@@ -1275,7 +1275,7 @@ dependencies = [
 [[package]]
 name = "soliton"
 version = "0.1.0"
-source = "git+https://github.com/unified-field-dev/soliton?branch=main#e931cd3a6d9267918f1b2d8cde86824f57899b96"
+source = "git+https://github.com/unified-field-dev/soliton?branch=main#03fe8dda1ca53ddbfb29c964bf46064ba99acc8f"
 dependencies = [
  "anyhow",
  "axum",
@@ -1525,7 +1525,7 @@ dependencies = [
 [[package]]
 name = "uf-quark"
 version = "0.1.3"
-source = "git+https://github.com/unified-field-dev/quark?branch=main#8f4cd00aaff350c8e718afb80ea40582f7ee971e"
+source = "git+https://github.com/unified-field-dev/quark?branch=main#9f96c681ebcc1088d2e30f9e8d0a12049a50e110"
 dependencies = [
  "inventory",
 ]
@@ -1533,7 +1533,7 @@ dependencies = [
 [[package]]
 name = "uf-valence"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#ecde60cba9602f738d175b5c43e5e08fe0196703"
 dependencies = [
  "uf-valence-backend-mem",
  "uf-valence-core",
@@ -1543,7 +1543,7 @@ dependencies = [
 [[package]]
 name = "uf-valence-backend-mem"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#ecde60cba9602f738d175b5c43e5e08fe0196703"
 dependencies = [
  "async-trait",
  "serde_json",
@@ -1554,7 +1554,7 @@ dependencies = [
 [[package]]
 name = "uf-valence-core"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#ecde60cba9602f738d175b5c43e5e08fe0196703"
 dependencies = [
  "async-trait",
  "chrono",
@@ -1573,7 +1573,7 @@ dependencies = [
 [[package]]
 name = "uf-valence-macros"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#ecde60cba9602f738d175b5c43e5e08fe0196703"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1584,7 +1584,7 @@ dependencies = [
 [[package]]
 name = "uf-valence-schema-dsl"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#ecde60cba9602f738d175b5c43e5e08fe0196703"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1594,7 +1594,7 @@ dependencies = [
 [[package]]
 name = "uf-valence-telemetry"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#ecde60cba9602f738d175b5c43e5e08fe0196703"
 dependencies = [
  "serde_json",
 ]
